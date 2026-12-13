@@ -8,7 +8,7 @@ I want to help people who are preparing for the AWS Solutions Architect exam by 
 This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.com/MahmoudGhrably/Nextwork-AWS-Cloud-Practitioner-Roadmap) repo. Some labs appear in both roadmaps, so they are shared here.
 
 ## Labs
-**Progress: 6 of 35 published**
+**Progress: 7 of 35 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
@@ -18,6 +18,7 @@ This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.c
 | 04 | [Build a Virtual Private Cloud](labs/04-build-a-virtual-private-cloud/build-a-virtual-private-cloud.pdf) | Create a VPC, a subnet and an internet gateway, then try the AWS CLI in CloudShell | About 1 hour |
 | 05 | [VPC Traffic Flow and Security](labs/05-vpc-traffic-flow-and-security/vpc-traffic-flow-and-security.pdf) | Set up a route table, security group and network ACL, then track your resources with EC2 Global View | About 1 hour |
 | 06 | [Creating a Private Subnet](labs/06-creating-a-private-subnet/creating-a-private-subnet.pdf) | Create a private subnet with its own route table and network ACL | About 30 minutes |
+| 07 | [Launching VPC Resources](labs/07-launching-vpc-resources/launching-vpc-resources.pdf) | Launch public and private EC2 instances, then set up a VPC quickly using the VPC resource map | About 1 hour |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
