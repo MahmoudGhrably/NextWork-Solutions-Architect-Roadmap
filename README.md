@@ -1,0 +1,24 @@
+# NextWork Solutions Architect Roadmap
+
+Hands-on labs from my journey through the Solutions Architect Roadmap on [nextwork.ai](https://nextwork.ai), to help you practice for the AWS Certified Solutions Architect exam.
+
+## Why this repo exists
+I want to help people who are preparing for the AWS Solutions Architect exam by doing, not only reading. This repo will cover all 35 projects of the roadmap, added one by one as I complete and polish them. Each lab shows the steps I took, with screenshots, explained in simple and professional English.
+
+This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.com/MahmoudGhrably/Nextwork-AWS-Cloud-Practitioner-Roadmap) repo. Some labs appear in both roadmaps, so they are shared here.
+
+## Labs
+**Progress: 1 of 35 published**
+
+| # | Lab | What you'll do | Time |
+|---|---|---|---|
+| 01 | [Set Up an AWS Account](labs/01-set-up-an-aws-account/set-up-an-aws-account.pdf) | Create and verify an account, set up billing, and turn on Free Tier alerts | About 10 minutes |
+
+## How to use these labs
+Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
+
+## A note on costs
+Some AWS services cost money. Check your plan and billing alerts before you start a lab.
+
+## Disclaimer
+This is a personal learning project. It is not an official NextWork or AWS repository.
