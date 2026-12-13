@@ -8,7 +8,7 @@ I want to help people who are preparing for the AWS Solutions Architect exam by 
 This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.com/MahmoudGhrably/Nextwork-AWS-Cloud-Practitioner-Roadmap) repo. Some labs appear in both roadmaps, so they are shared here.
 
 ## Labs
-**Progress: 10 of 35 published**
+**Progress: 11 of 35 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
@@ -22,6 +22,7 @@ This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.c
 | 08 | [Testing VPC Connectivity](labs/08-testing-vpc-connectivity/testing-vpc-connectivity.pdf) | Connect to your servers, fix blocked traffic, and test connectivity with ping and curl | About 1 hour |
 | 09 | [VPC Peering](labs/09-vpc-peering/vpc-peering.pdf) | Connect two VPCs with a peering connection, update route tables, and test it with ping | About 1 hour |
 | 10 | [VPC Monitoring with Flow Logs](labs/10-vpc-monitoring-with-flow-logs/vpc-monitoring-with-flow-logs.pdf) | Record network traffic with VPC Flow Logs and analyze it with CloudWatch Logs Insights | About 1 hour |
+| 11 | [Access S3 from a VPC](labs/11-access-s3-from-a-vpc/access-s3-from-a-vpc.pdf) | Use the AWS CLI on an EC2 instance to list and upload files in an S3 bucket | About 30 minutes |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
