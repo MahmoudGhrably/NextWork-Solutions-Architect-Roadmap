@@ -8,11 +8,12 @@ I want to help people who are preparing for the AWS Solutions Architect exam by 
 This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.com/MahmoudGhrably/Nextwork-AWS-Cloud-Practitioner-Roadmap) repo. Some labs appear in both roadmaps, so they are shared here.
 
 ## Labs
-**Progress: 1 of 35 published**
+**Progress: 2 of 35 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
 | 01 | [Set Up an AWS Account](labs/01-set-up-an-aws-account/set-up-an-aws-account.pdf) | Create and verify an account, set up billing, and turn on Free Tier alerts | About 10 minutes |
+| 02 | [Host a Website on Amazon S3](labs/02-host-a-website-on-amazon-s3/host-a-website-on-amazon-s3.pdf) | Create a bucket, upload a site, turn on static hosting, fix a 403 error and add a bucket policy | About 30 minutes |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
