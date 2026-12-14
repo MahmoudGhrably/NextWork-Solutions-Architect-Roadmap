@@ -8,7 +8,7 @@ I want to help people who are preparing for the AWS Solutions Architect exam by 
 This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.com/MahmoudGhrably/Nextwork-AWS-Cloud-Practitioner-Roadmap) repo. Some labs appear in both roadmaps, so they are shared here.
 
 ## Labs
-**Progress: 12 of 35 published**
+**Progress: 13 of 35 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
@@ -24,6 +24,7 @@ This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.c
 | 10 | [VPC Monitoring with Flow Logs](labs/10-vpc-monitoring-with-flow-logs/vpc-monitoring-with-flow-logs.pdf) | Record network traffic with VPC Flow Logs and analyze it with CloudWatch Logs Insights | About 1 hour |
 | 11 | [Access S3 from a VPC](labs/11-access-s3-from-a-vpc/access-s3-from-a-vpc.pdf) | Use the AWS CLI on an EC2 instance to list and upload files in an S3 bucket | About 30 minutes |
 | 12 | [VPC Endpoints](labs/12-vpc-endpoints/vpc-endpoints.pdf) | Connect your VPC to S3 privately with a gateway endpoint, then control access with bucket and endpoint policies | About 1 hour |
+| 13 | [Aurora Database with EC2](labs/13-aurora-database-with-ec2/aurora-database-with-ec2.pdf) | Create an Aurora MySQL database and connect it to an EC2 web server instance | About 1 hour |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
