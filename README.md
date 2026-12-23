@@ -8,7 +8,7 @@ I want to help people who are preparing for the AWS Solutions Architect exam by 
 This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.com/MahmoudGhrably/Nextwork-AWS-Cloud-Practitioner-Roadmap) repo. Some labs appear in both roadmaps, so they are shared here.
 
 ## Labs
-**Progress: 15 of 35 published**
+**Progress: 16 of 35 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
@@ -27,6 +27,7 @@ This is the next step after my [AWS Cloud Practitioner Roadmap](https://github.c
 | 13 | [Aurora Database with EC2](labs/13-aurora-database-with-ec2/aurora-database-with-ec2.pdf) | Create an Aurora MySQL database and connect it to an EC2 web server instance | 1 hour |
 | 14 | [Connect a Web App with Aurora](labs/14-connect-a-web-app-with-aurora/connect-a-web-app-with-aurora.pdf) | Build a PHP web app on EC2 and connect it to your Aurora MySQL database | 1 hour |
 | 15 | [Load Data into DynamoDB](labs/15-load-data-into-dynamodb/load-data-into-dynamodb.pdf) | Create DynamoDB tables with the CLI and load sample data into them | 1 hour |
+| 16 | [Query Data with DynamoDB](labs/16-query-data-with-dynamodb/query-data-with-dynamodb.pdf) | Query DynamoDB tables in the console and the CLI, and run a transaction across two tables | 1 hour |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
